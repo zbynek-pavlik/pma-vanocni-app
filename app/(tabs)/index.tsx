@@ -1,8 +1,8 @@
 import { View, Text, Pressable, FlatList } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useMemo } from 'react';
-import { useAdventStore } from '../../src/store/adventStore';
-import { colors } from '../../src/ui/theme';
+import { useAdventStore } from '@/src/store/adventStore';
+import { colors } from '@/src/ui/theme';
 
 export default function CalendarPage() {
   const router = useRouter();
